@@ -1,5 +1,5 @@
 pillar,weight_pct,pillar_score,composite_base,+5pp,-5pp,impact_range
-bond_vigilantes,30.0,81.6,44.4,47.5,41.3,6.18
-concentration,20.0,1.8,44.4,42.0,46.8,4.79
-ipo_saturation,15.0,28.2,44.4,43.6,45.3,1.75
-private_credit,35.0,41.4,44.4,44.6,44.3,0.36
+bond_vigilantes,30.0,82.0,44.2,47.3,41.1,6.18
+concentration,20.0,0.8,44.2,41.8,46.6,4.77
+ipo_saturation,15.0,20.5,44.2,43.3,45.1,1.76
+private_credit,35.0,37.9,44.2,44.4,44.0,0.35
